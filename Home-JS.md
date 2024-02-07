@@ -17,13 +17,11 @@
     Convert data extracted from JSON into display-able metadata
     Apply it into HTML code
 
-## DisplayErrorScreen()
-    Dependencies: URL and local HTML
-    Detect if data is readable
-    If it is unreadable, display error screen from DOM element
-    (be sure to refer them back to the site again)
-
 ## RemoveLoadingScreen()
     Dependencies: URL and local HTML
-    If data is readable and ready to be displayed, the loading screen will be removed
-    Data is displayed onto screen through HTML
+    Check if data is readable
+    Remove DOM element - loading screen
+    if readable,
+    Display data onto screen through HTML
+    if not,
+    Show error message
